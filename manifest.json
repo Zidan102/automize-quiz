@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Quiz Helper Vision",
+  "version": "1.0",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.edlink.id/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
